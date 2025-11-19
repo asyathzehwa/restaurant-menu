@@ -13,3 +13,7 @@ A React app showcasing a restaurant menu using reusable components.
 1. Clone the repo
 2. Run `npm install`
 3. Run `npm run dev`
+
+## github link
+https://github.com/asyathzehwa/restaurant-menu.git
+
